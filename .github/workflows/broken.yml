@@ -5,6 +5,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Read the readme
+        uses: actions/checkout@v4
         run: cat README.md
       - name: Show the Python version
-        run: pyhton3 --version
+        run: python3 --version
