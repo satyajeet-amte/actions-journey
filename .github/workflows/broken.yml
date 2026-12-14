@@ -6,6 +6,7 @@ jobs:
     steps:
       - name: Read the readme
         uses: actions/checkout@v4
+      - name: Read the readme
         run: cat README.md
       - name: Show the Python version
         run: python3 --version
