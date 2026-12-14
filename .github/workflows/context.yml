@@ -6,7 +6,7 @@ jobs:
   steps:
     - name: repo name
       run: |
-         echo "Repository: ${{github.respository}}"
+         echo "Repository: ${{github.repository}}"
          echo "Branch Name: ${{github.ref_name}}"
          echo " Commit ID: ${{github.sha}}"
          echo " Event: ${{github.event_name}}"
