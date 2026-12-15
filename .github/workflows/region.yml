@@ -1,0 +1,8 @@
+name: Repo_Variables
+on: push
+jobs:
+ variable:
+  runs-on: ubuntu-latest
+  steps:
+   - name: target repo var
+     run: echo "Deploying to ${{ vars.DEPLOY_REGION }} "
