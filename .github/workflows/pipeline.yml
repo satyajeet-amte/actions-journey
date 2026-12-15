@@ -1,4 +1,4 @@
-\name: variable_parcel
+name: variable_parcel
 on: push
 jobs:
  build:
