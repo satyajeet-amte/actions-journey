@@ -1,0 +1,21 @@
+name: Environment
+on: push
+env:
+ APP_NAME: journey
+jobs:
+ build: 
+  runs-on: ubuntu-latest
+  env:
+   LOG_LEVEL: info
+  steps:
+    - name: Default_level
+      run: |
+       echo "App_name: $APP_NAME"
+       echo "log_level: $LOG_LEVEL"
+    
+    - name: Overriden_level
+      env:
+        LOG_LEVEL: debug
+      run: |
+        echo "App_name: $APP_NAME"
+        echo "log_level: $LOG_LEVEL"
