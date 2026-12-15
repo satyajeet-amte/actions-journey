@@ -7,7 +7,7 @@ jobs:
    version: ${{steps.ver.outputs.version}}
   steps:
     - id: ver
-      run: echo "version=1.5.2" >> $GITHUB_OUTPUT
+      run: echo "version=1.5.2" >> "$GITHUB_OUTPUT"
 
  test:
   runs-on: ubuntu-latest
