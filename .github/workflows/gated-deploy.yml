@@ -1,0 +1,11 @@
+name: Conditionals
+on: push
+jobs:
+ something:
+  runs-on: ubuntu-latest
+  steps:
+   - name: Run tests
+     run: echo "Hello World!"
+   - name: Deploy
+     if: github.ref == 'refs/heads/main'
+     run: echo "Deploying"
