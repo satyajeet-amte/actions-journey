@@ -11,6 +11,6 @@ jobs:
     - run: echo "Running unit-tests!"
  package:
   runs-on: ubuntu-latest
-  needs: [lint,unit-tests]
+  needs: [lint, unit-tests]
   steps:
    - run: echo "Executed Package"
