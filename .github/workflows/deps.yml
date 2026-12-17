@@ -9,7 +9,7 @@ jobs:
        uses: actions/cache@v4
        with:
          path: ~/.cache/pip
-         key: pip-${{ hashFiles('requirements') }}
+         key: pip-${{ hashFiles('requirements.txt') }}
          restore-keys: |
            pip-
      - name: Install dependencies
