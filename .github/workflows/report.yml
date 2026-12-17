@@ -1,0 +1,14 @@
+name: Artifact
+on: push
+jobs:
+ produce:
+  runs-on: ubuntu-latest
+  steps:
+   - name: write
+     run: date > report.txt
+   - name: read
+     uses: actions/upload-artifact@v4
+     with:
+      name: build-report
+      path: report.txt
+      retention-days: 5
