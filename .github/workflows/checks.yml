@@ -1,0 +1,8 @@
+name: Reusable
+on:  workflow_call
+jobs:
+ simple:
+  runs-on: ubuntu-latest 
+  steps: 
+   - uses: actions/checkout@v4
+   - run: echo "Running from actions"
