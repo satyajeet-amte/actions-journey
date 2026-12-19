@@ -1,16 +1,9 @@
-name: In-Out
+name: calling
 on: push
 jobs:
- lint:
-  runs-on: ubuntu-latest
-  steps:
-    - run: echo "Running lint!"
- unit-tests:
-  runs-on: ubuntu-latest
-  steps:
-    - run: echo "Running unit-tests!"
- package:
-  runs-on: ubuntu-latest
-  needs: [lint, unit-tests]
-  steps:
-   - run: echo "Executed Package"
+ output:
+  uses: ./.github/workflows/call_workflow.yml
+  with:
+   environment: production
+   secrets:
+     NOTIFY_TOKEN: ${{ secrets.NOTIFY_TOKEN }}
