@@ -2,8 +2,8 @@ name: calling
 on: push
 jobs:
  output:
-  uses: ./.github/workflows/call_workflow.yml
+  uses: ./.github/workflows/notify.yml
   with:
    environment: production
-   secrets:
+  secrets:
      NOTIFY_TOKEN: ${{ secrets.NOTIFY_TOKEN }}
