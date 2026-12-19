@@ -1,0 +1,17 @@
+name: call_workflow
+on: 
+ workflow_call:
+  inputs:
+   environment:
+    type: string
+    required: true
+  secrets:
+   NOTIFY_TOKEN:
+    required: true
+jobs:
+ output:
+  runs-on: ubuntu-latest
+  steps:
+   - run: |
+      echo "Input in ${{ inputs.environment }}"
+      echo "Secret is ${{ secrets.NOTIFY_TOKEN }}"
