@@ -1,0 +1,11 @@
+name: composite-with-Input
+description: Experiment with composite actions with input
+inputs:
+ app-name:
+  description: Name of app
+  required: true
+runs:
+ using: composite
+ steps:
+  - run: echo "App name is ${{ inputs.app-name }}"
+    shell: bash

@@ -1,0 +1,8 @@
+name: composite-action-input-testing
+on: push
+jobs:
+ testing:
+  runs-on: ubuntu-latest
+  steps:
+   - run: actions/checkout@v4
+   - run: ./.github/actions/announce
