@@ -1,0 +1,10 @@
+name: Composite-Actions
+description: Practice actions
+runs:
+ using: composite
+ steps:
+  - run: echo "Commit $GITHUB_SHA"
+    shell: bash
+  - run: echo "Branch $GITHUB_REF_NAME"
+    shell: bash
+
