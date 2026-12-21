@@ -4,5 +4,5 @@ jobs:
  testing:
   runs-on: ubuntu-latest
   steps:
-   - run: actions/checkout@v4
-   - run: ./.github/actions/announce
+   - uses: actions/checkout@v4
+   - uses: ./.github/actions/announce
